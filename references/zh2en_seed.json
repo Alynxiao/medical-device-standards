@@ -1,0 +1,667 @@
+{
+ "镍钛": [
+  "nickel-titanium",
+  "nickel titanium",
+  "nitinol",
+  "NiTi"
+ ],
+ "钛": [
+  "titanium"
+ ],
+ "钛合金": [
+  "titanium alloy",
+  "Ti-6Al-4V",
+  "Ti6Al4V"
+ ],
+ "不锈钢": [
+  "stainless steel"
+ ],
+ "钴铬钼": [
+  "cobalt-chromium-molybdenum",
+  "cobalt chromium molybdenum",
+  "cobalt-chrome-molybdenum"
+ ],
+ "钴铬": [
+  "cobalt-chromium",
+  "cobalt chromium"
+ ],
+ "铬": [
+  "chromium"
+ ],
+ "钼": [
+  "molybdenum"
+ ],
+ "钴": [
+  "cobalt"
+ ],
+ "聚乙烯": [
+  "polyethylene"
+ ],
+ "超高分子量聚乙烯": [
+  "ultra-high-molecular-weight polyethylene",
+  "UHMWPE"
+ ],
+ "聚氨酯": [
+  "polyurethane"
+ ],
+ "硅胶": [
+  "silicone"
+ ],
+ "硅橡胶": [
+  "silicone rubber"
+ ],
+ "陶瓷": [
+  "ceramic",
+  "ceramics"
+ ],
+ "聚合物": [
+  "polymer",
+  "polymeric"
+ ],
+ "水凝胶": [
+  "hydrogel"
+ ],
+ "胶原": [
+  "collagen"
+ ],
+ "藻酸盐": [
+  "alginate"
+ ],
+ "聚醚醚酮": [
+  "PEEK",
+  "polyetheretherketone"
+ ],
+ "聚甲基丙烯酸甲酯": [
+  "polymethyl methacrylate",
+  "PMMA"
+ ],
+ "聚四氟乙烯": [
+  "polytetrafluoroethylene",
+  "PTFE"
+ ],
+ "骨水泥": [
+  "bone cement"
+ ],
+ "树脂": [
+  "resin"
+ ],
+ "合金": [
+  "alloy"
+ ],
+ "金属": [
+  "metallic",
+  "metal"
+ ],
+ "粉末": [
+  "powder"
+ ],
+ "涂层": [
+  "coating",
+  "coated"
+ ],
+ "多孔": [
+  "porous",
+  "porosity"
+ ],
+ "可吸收": [
+  "absorbable",
+  "resorbable"
+ ],
+ "降解": [
+  "degradation",
+  "degradable"
+ ],
+ "锻造": [
+  "wrought"
+ ],
+ "铸造": [
+  "cast",
+  "casting"
+ ],
+ "烧结": [
+  "sintered",
+  "sintering"
+ ],
+ "支架": [
+  "stent",
+  "stents"
+ ],
+ "导管": [
+  "catheter",
+  "catheters"
+ ],
+ "导丝": [
+  "guidewire",
+  "guide wire"
+ ],
+ "球囊": [
+  "balloon"
+ ],
+ "瓣膜": [
+  "valve"
+ ],
+ "移植物": [
+  "graft"
+ ],
+ "假体": [
+  "prosthesis",
+  "prostheses"
+ ],
+ "植入物": [
+  "implant",
+  "implants",
+  "implantable"
+ ],
+ "螺钉": [
+  "screw"
+ ],
+ "钢板": [
+  "plate"
+ ],
+ "针": [
+  "needle",
+  "needles"
+ ],
+ "注射器": [
+  "syringe",
+  "syringes"
+ ],
+ "输液": [
+  "infusion"
+ ],
+ "输液泵": [
+  "infusion pump"
+ ],
+ "起搏器": [
+  "pacemaker"
+ ],
+ "除颤器": [
+  "defibrillator"
+ ],
+ "血液透析": [
+  "hemodialysis",
+  "haemodialysis"
+ ],
+ "呼吸机": [
+  "ventilator"
+ ],
+ "麻醉": [
+  "anaesthetic",
+  "anesthetic",
+  "anesthesia",
+  "anesthesiology"
+ ],
+ "轮椅": [
+  "wheelchair",
+  "wheelchairs"
+ ],
+ "助行器": [
+  "walker",
+  "walking aid"
+ ],
+ "病床": [
+  "bed",
+  "beds"
+ ],
+ "手术台": [
+  "surgical table",
+  "operating table"
+ ],
+ "内窥镜": [
+  "endoscope",
+  "endoscopic",
+  "endoscopy"
+ ],
+ "腹腔镜": [
+  "laparoscopic",
+  "laparoscopy"
+ ],
+ "激光": [
+  "laser",
+  "lasers"
+ ],
+ "电极": [
+  "electrode",
+  "electrodes"
+ ],
+ "传感器": [
+  "sensor",
+  "sensors"
+ ],
+ "监护仪": [
+  "monitor",
+  "monitoring"
+ ],
+ "体温计": [
+  "thermometer"
+ ],
+ "血压计": [
+  "sphygmomanometer",
+  "blood pressure"
+ ],
+ "助听器": [
+  "hearing aid"
+ ],
+ "隐形眼镜": [
+  "contact lens",
+  "contact lenses"
+ ],
+ "人工晶状体": [
+  "intraocular lens",
+  "intraocular lenses"
+ ],
+ "牙科": [
+  "dental",
+  "dentistry"
+ ],
+ "正畸": [
+  "orthodontic"
+ ],
+ "义齿": [
+  "denture",
+  "dentures"
+ ],
+ "接骨": [
+  "fixation"
+ ],
+ "缝合": [
+  "suture",
+  "sutures"
+ ],
+ "敷料": [
+  "dressing",
+  "dressings"
+ ],
+ "手术衣": [
+  "gown",
+  "gowns"
+ ],
+ "手套": [
+  "glove",
+  "gloves"
+ ],
+ "口罩": [
+  "mask",
+  "masks"
+ ],
+ "注射针": [
+  "hypodermic"
+ ],
+ "骨钉": [
+  "bone screw"
+ ],
+ "骨板": [
+  "bone plate"
+ ],
+ "髓内钉": [
+  "intramedullary nail"
+ ],
+ "吸引器": [
+  "suction"
+ ],
+ "雾化器": [
+  "nebulizer",
+  "nebulizing",
+  "nebuliser"
+ ],
+ "氧合器": [
+  "oxygenator"
+ ],
+ "血袋": [
+  "blood bag"
+ ],
+ "离心机": [
+  "centrifuge",
+  "centrifugal"
+ ],
+ "培养箱": [
+  "incubator"
+ ],
+ "显微镜": [
+  "microscope"
+ ],
+ "天平": [
+  "balance"
+ ],
+ "心电图": [
+  "electrocardiograph",
+  "ECG",
+  "EKG"
+ ],
+ "脑电图": [
+  "electroencephalograph",
+  "EEG"
+ ],
+ "血氧": [
+  "oximeter",
+  "oximetry"
+ ],
+ "血糖": [
+  "glucose"
+ ],
+ "试纸": [
+  "test strip",
+  "reagent strip"
+ ],
+ "试剂": [
+  "reagent",
+  "reagents"
+ ],
+ "校准品": [
+  "calibrator"
+ ],
+ "质控品": [
+  "control material"
+ ],
+ "疲劳": [
+  "fatigue"
+ ],
+ "腐蚀": [
+  "corrosion"
+ ],
+ "磨损": [
+  "wear"
+ ],
+ "拉伸": [
+  "tensile",
+  "tension"
+ ],
+ "压缩": [
+  "compression"
+ ],
+ "弯曲": [
+  "bending",
+  "bend"
+ ],
+ "扭转": [
+  "torsion",
+  "torsional"
+ ],
+ "硬度": [
+  "hardness"
+ ],
+ "粗糙度": [
+  "roughness"
+ ],
+ "孔隙率": [
+  "porosity"
+ ],
+ "泄漏": [
+  "leak",
+  "leakage"
+ ],
+ "爆破": [
+  "burst"
+ ],
+ "加速老化": [
+  "accelerated aging"
+ ],
+ "货架期": [
+  "shelf life",
+  "shelf-life"
+ ],
+ "包装": [
+  "packaging",
+  "package"
+ ],
+ "灭菌": [
+  "sterilization",
+  "sterilisation"
+ ],
+ "环氧乙烷": [
+  "ethylene oxide"
+ ],
+ "辐照": [
+  "irradiation",
+  "radiation sterilization"
+ ],
+ "生物相容性": [
+  "biocompatibility"
+ ],
+ "细胞毒性": [
+  "cytotoxicity"
+ ],
+ "致敏": [
+  "sensitization"
+ ],
+ "刺激": [
+  "irritation"
+ ],
+ "溶血": [
+  "hemolysis"
+ ],
+ "热原": [
+  "pyrogen"
+ ],
+ "内毒素": [
+  "endotoxin"
+ ],
+ "无菌": [
+  "sterile",
+  "sterility"
+ ],
+ "清洁度": [
+  "cleanliness",
+  "clean"
+ ],
+ "颗粒": [
+  "particle",
+  "particles",
+  "particulate"
+ ],
+ "磁共振": [
+  "magnetic resonance"
+ ],
+ "X射线": [
+  "x-ray",
+  "xray"
+ ],
+ "超声": [
+  "ultrasound",
+  "ultrasonic",
+  "ultrasonography"
+ ],
+ "计算机断层": [
+  "computed tomography"
+ ],
+ "辐射": [
+  "radiation"
+ ],
+ "剂量": [
+  "dose"
+ ],
+ "电气安全": [
+  "electrical safety"
+ ],
+ "电磁兼容": [
+  "electromagnetic compatibility",
+  "EMC"
+ ],
+ "软件": [
+  "software"
+ ],
+ "网络安全": [
+  "security",
+  "cybersecurity"
+ ],
+ "可用性": [
+  "usability"
+ ],
+ "风险管理": [
+  "risk management"
+ ],
+ "统计": [
+  "statistical",
+  "statistics"
+ ],
+ "抽样": [
+  "sampling",
+  "sample size"
+ ],
+ "形状记忆": [
+  "shape memory"
+ ],
+ "相变": [
+  "transformation"
+ ],
+ "超弹性": [
+  "superelastic",
+  "superelasticity"
+ ],
+ "尺寸": [
+  "size",
+  "dimension"
+ ],
+ "温度": [
+  "temperature"
+ ],
+ "压力": [
+  "pressure"
+ ],
+ "流量": [
+  "flow"
+ ],
+ "泄漏电流": [
+  "leakage current"
+ ],
+ "绝缘": [
+  "insulation"
+ ],
+ "髋关节": [
+  "hip"
+ ],
+ "膝关节": [
+  "knee"
+ ],
+ "肩关节": [
+  "shoulder"
+ ],
+ "踝关节": [
+  "ankle"
+ ],
+ "肘关节": [
+  "elbow"
+ ],
+ "腕关节": [
+  "wrist"
+ ],
+ "脊柱": [
+  "spinal",
+  "spine"
+ ],
+ "椎间": [
+  "intervertebral"
+ ],
+ "骨": [
+  "bone"
+ ],
+ "软骨": [
+  "cartilage"
+ ],
+ "心脏": [
+  "cardiac",
+  "heart"
+ ],
+ "心血管": [
+  "cardiovascular"
+ ],
+ "血管": [
+  "vascular"
+ ],
+ "血液": [
+  "blood"
+ ],
+ "神经": [
+  "neurological",
+  "neural",
+  "nerve"
+ ],
+ "眼科": [
+  "ophthalmic",
+  "ocular"
+ ],
+ "耳鼻喉": [
+  "otolaryngology",
+  "ear",
+  "ENT"
+ ],
+ "乳腺": [
+  "breast"
+ ],
+ "皮肤": [
+  "skin"
+ ],
+ "伤口": [
+  "wound"
+ ],
+ "颌面": [
+  "maxillofacial"
+ ],
+ "颅": [
+  "cranial",
+  "skull"
+ ],
+ "疝": [
+  "hernia"
+ ],
+ "泌尿": [
+  "urology",
+  "urinary"
+ ],
+ "妇产": [
+  "gynecological",
+  "obstetric"
+ ],
+ "呼吸": [
+  "respiratory"
+ ],
+ "消化道": [
+  "gastrointestinal"
+ ],
+ "肌肉": [
+  "muscle"
+ ],
+ "韧带": [
+  "ligament"
+ ],
+ "肌腱": [
+  "tendon"
+ ],
+ "组织工程": [
+  "tissue engineering",
+  "tissue-engineered",
+  "tissue engineered"
+ ],
+ "纳米": [
+  "nanotechnology",
+  "nano"
+ ],
+ "骨科": [
+  "orthopaedic",
+  "orthopedic"
+ ],
+ "放射": [
+  "radiology",
+  "radiographic"
+ ],
+ "牙": [
+  "tooth",
+  "teeth"
+ ],
+ "骨髓": [
+  "bone marrow"
+ ],
+ "脂肪": [
+  "fat"
+ ],
+ "精子": [
+  "semen",
+  "sperm"
+ ],
+ "透析": [
+  "dialysis",
+  "dialysate",
+  "dialyzer",
+  "dialyser"
+ ]
+}
